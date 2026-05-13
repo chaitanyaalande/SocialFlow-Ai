@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://socialflow-ai-0c5j.onrender.com',
+  baseURL: 'https://socialflow-ai-0c5j.onrender.com/api',
   timeout: 30000,
   headers: { 'Content-Type': 'application/json' },
 });
